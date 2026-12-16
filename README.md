@@ -25,3 +25,19 @@ This is the updated static website for `https://drsabarishspine.github.io`.
 - Review the email address and all profile details before publishing.
 
 The site contains no patient-identifiable information.
+
+
+## Version 2.1 content changes
+- Removed the Research Interests / project descriptions section.
+- Removed internal publication-verification wording.
+- Removed the Best Upcoming Faculty Award entry.
+- Removed internal grant-disclosure wording.
+- Removed qualification editorial notes while retaining the FNB training and AFIH qualification entries.
+
+
+## Version 2.2 publication update
+- Replaced the publication section with eight selected publication entries.
+- Prioritised spine-related work at the top.
+- Added DOI links only where a DOI was matched to the corresponding article.
+- Three entries are displayed without DOI links because the exact DOI/article match was not sufficiently confirmed from the records reviewed.
+- The Research Interests/project-description section remains removed.
