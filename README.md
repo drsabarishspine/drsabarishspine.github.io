@@ -35,7 +35,7 @@ The site contains no patient-identifiable information.
 - Removed qualification editorial notes while retaining the FNB training and AFIH qualification entries.
 
 
-## Version 2.2 publication update
+## Final Version 2.4 publication update
 - Replaced the publication section with eight selected publication entries.
 - Prioritised spine-related work at the top.
 - Added DOI links only where a DOI was matched to the corresponding article.

@@ -36,3 +36,40 @@
   .hero-portrait { justify-self:start; width:min(100%, 360px); margin-top:28px; }
   .publication { grid-template-columns:1fr; gap:8px; }
 }
+
+
+/* Version 2.3 — balanced profile layout */
+#about.split {
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 1240px;
+  margin-inline: auto;
+}
+#about .section-title {
+  max-width: 100%;
+}
+#about .section-title h2 {
+  font-size: clamp(32px, 3.6vw, 42px);
+  line-height: 1.15;
+}
+#about .content {
+  max-width: 900px;
+  margin-left: 0;
+  font-size: 15px;
+  line-height: 1.75;
+}
+#about .content .lead {
+  max-width: 900px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+#about .content p {
+  margin-top: 0;
+  margin-bottom: 17px;
+}
+@media (max-width: 680px) {
+  #about.split { gap: 18px; }
+  #about .section-title h2 { font-size: 32px; }
+  #about .content { font-size: 14px; }
+  #about .content .lead { font-size: 17px; }
+}
