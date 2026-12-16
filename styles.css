@@ -68,7 +68,7 @@
   margin-bottom: 17px;
 }
 @media (max-width: 680px) {
-  #about.split { gap: 18px; }
+  #about.split { gap: 20px; padding-top: 72px; }
   #about .section-title h2 { font-size: 32px; }
   #about .content { font-size: 14px; }
   #about .content .lead { font-size: 17px; }
