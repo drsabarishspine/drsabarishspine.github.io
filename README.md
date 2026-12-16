@@ -1,32 +1,27 @@
-# Dr. Sabarish | Spine Surgery
+# Dr. Sabarishwaran Arivazhagan — Website Version 2.0
 
-A responsive, professional academic portfolio starter. It is designed to be hosted free on GitHub Pages.
+This is the updated static website for `https://drsabarishspine.github.io`.
 
-## Before public launch
-- Confirm the exact professional name and spelling.
-- Verify every qualification, institution, date and designation.
-- Add your professional photograph only if you have permission to publish it.
-- Add publication citations only after checking the journal record, author order and DOI.
-- Add LinkedIn, ORCID and professional email links.
-- Remove any confidential institutional information, unpublished sensitive research details or patient-identifiable information.
-- This is an academic portfolio, not a substitute for local medical advertising/communications rules. Check applicable professional guidance before adding service promotion or patient-facing claims.
+## Files
+- `index.html` — website content and metadata
+- `styles.css` — responsive navy-and-white design
+- `script.js` — mobile navigation and footer year
+- `assets/dr-sabarishwaran-arivazhagan.jpg` — selected profile portrait
+- `assets/favicon.svg` — site icon
 
-## Publish free using GitHub Pages
-1. Create a free account at https://github.com.
-2. Create a **public** repository named exactly `YOUR-USERNAME.github.io`.
-3. Upload `index.html`, `styles.css`, `script.js` and the `assets` folder to the repository root.
-4. Open repository **Settings → Pages**.
-5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. Wait for the Pages deployment to finish. The site will be at `https://YOUR-USERNAME.github.io`.
-7. Test on a phone and computer.
+## Publish the update
+1. Open the GitHub repository: https://github.com/drsabarishspine/drsabarishspine.github.io
+2. Open each existing file and use **Add file → Upload files** to upload the updated files from this folder, preserving the `assets` folder structure.
+3. Upload `index.html`, `styles.css`, `script.js`, `README.md`, and the two files inside `assets`.
+4. Choose **Commit changes** to the `main` branch.
+5. GitHub Pages will automatically rebuild the site. Refresh the live site after a few minutes.
 
-A public GitHub repository exposes the website source code. Do not upload passwords, private documents, patient data or confidential research material.
+## Important verification before public launch
+- Confirm official certificate wording for AFIH and DGFASLI.
+- Confirm exact award titles and dates against certificates.
+- The available CV/ORCID export contained three clearly identifiable authored publication records; additional records should be checked against the original journal pages before being added.
+- Confirm that research project descriptions and the professional portrait are approved for public use.
+- No pending grant application is presented as an awarded grant.
+- Review the email address and all profile details before publishing.
 
-## Google discoverability
-1. Once the site is live, add the website to Google Search Console and complete ownership verification.
-2. Submit the homepage URL for indexing.
-3. Link the website from LinkedIn and ORCID.
-4. Use the same professional name consistently on your website and academic profiles.
-5. Keep the website updated with accurate, useful information.
-
-Google indexing and ranking are not guaranteed and may take time. A free GitHub Pages address is not a custom `.com` domain; a custom domain can be connected later.
+The site contains no patient-identifiable information.
